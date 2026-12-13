@@ -1,11 +1,16 @@
 package paquete;
-
+import java.util.Scanner;
 public class ControlVersiones {
 
 	public static void main(String[] args) {
 		System.out.println("Inicio del proyecto");
 		System.out.println("Trabajando con git");
-		s
+		Scanner teclado = new Scanner(System.in);
+		int numero = 0;
+		
+		System.out.println("Introduce un numero");
+		numero = teclado.nextInt();
+		System.out.println(numero);
 		
 	}
 
