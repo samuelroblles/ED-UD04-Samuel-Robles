@@ -11,7 +11,7 @@ public class ControlVersiones {
 		System.out.println("Introduce un numero");
 		numero = teclado.nextInt();
 		System.out.println(numero);
-		
+		System.out.println("Cambio realizado desde GitHub");
 	}
 
 }
